@@ -7,7 +7,7 @@
 - 建立更多 runner, 目前僅有兩部 dind(docker in docker) runner, 未來業務更重時需要再建立
 
 ## 如何使用
-1. https://gitlab.mukicorp.com/admin/runners
+1. 進入Gitlab-Admin-Runner介面
 2. 右上角 Create instance runner
 3. 調整 Tags.  ex:docker
 4. 根據需求決定是否跑沒有 tag 的 job (Run untagged jobs是否勾選)
